@@ -59,14 +59,14 @@ I build projects through **vibe coding** — combining intuition, creative direc
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=GhostFaith&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=06B6D4&text_color=E2E8F0" alt="GhostFaith GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=GhostFaith&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=06B6D4&text_color=E2E8F0" alt="GhostFaith GitHub Stats" />
   <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=GhostFaith&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=06B6D4&currStreakLabel=A855F7" alt="GhostFaith Streak Stats" />
 </div>
 
 <br />
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhostFaith&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E2E8F0" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GhostFaith&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E2E8F0" alt="Top Languages" />
 </div>
 
 ---
